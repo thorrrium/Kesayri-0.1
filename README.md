@@ -15,8 +15,8 @@ Detailed engineering logs (in Russian, including failures, bugs caught, and uned
 - [`Sango/PRACTICE_LOG_SANGO.md`](Sango/PRACTICE_LOG_SANGO.md)
 
 **Weights & Downloads:**
-- **Hugging Face (raw `.pt` + tokenizers):** [huggingface.co/mnnlllw/Kesayri-0.1](https://huggingface.co/mnnlllw/Kesayri-0.1)
-- **GitHub Release (`v0.1.0`):** [github.com/manulllow/Kesayri-0.1/releases/tag/v0.1.0](https://github.com/manulllow/Kesayri-0.1/releases/tag/v0.1.0)
+- **Hugging Face (raw `.pt`, tokenizers & full mirror):** [huggingface.co/mnnlllw/Kesayri-0.1](https://huggingface.co/mnnlllw/Kesayri-0.1)
+- **GitHub Repository:** [github.com/thorrrium/Kesayri-0.1](https://github.com/thorrrium/Kesayri-0.1)
 
 ---
 
@@ -148,7 +148,7 @@ python eval_bench.py \
 
 ## Weights
 
-Checkpoints (`.pt`) are excluded from git via `.gitignore` and hosted on **Hugging Face** ([`mnnlllw/Kesayri-0.1`](https://huggingface.co/mnnlllw/Kesayri-0.1)) and **GitHub Releases** ([`v0.1.0`](https://github.com/manulllow/Kesayri-0.1/releases/tag/v0.1.0)):
+Checkpoints (`.pt`) are excluded from git via `.gitignore` and hosted on **Hugging Face** ([`mnnlllw/Kesayri-0.1`](https://huggingface.co/mnnlllw/Kesayri-0.1)):
 - `celestine/celestine_final.pt` (~405 MB) — Phase 4b `Celestine` chat checkpoint (`6.45B` pretrain + `1,437`-dialogue clean SFT + `RTP` refresh)
 - `celestine/celestine_base_645b.pt` (~405 MB) — Phase 3b `Celestine` base checkpoint (`p3b_rtp/latest.pt`, for benchmarks & custom SFT)
 - `celestine/tokenizer.json` — `BPE-32768` tokenizer (`CELESTINE_MIX`)
