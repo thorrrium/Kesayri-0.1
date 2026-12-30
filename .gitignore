@@ -1,0 +1,33 @@
+# Python & environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Model weights, shards, packed datasets & temp artifacts
+*.pt
+*.pth
+*.bin
+*.npz
+*.tmp
+*.safetensors
+
+# Training runs & local data directories
+Sango/runs/
+Sango/data/
+Celestine/runs/
+Celestine/data/
+Sango/checkpoints/*.pt
+Celestine/checkpoints/*.pt
+
+# Backups & local machine launchers
+*_backup.jsonl
+sango.cmd
+celestine.cmd
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
