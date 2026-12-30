@@ -1,5 +1,7 @@
 # Kesayri 0.1 — From-Scratch Dual-Axis LLMs (`Sango 33M` & `Celestine 106M`)
 
+> **Language / Язык:** **English** · [Русский](README.ru.md)
+
 Clean, standalone PyTorch implementation of two decoder-only language models trained **from scratch** (custom tokenizer, data pipeline, training loop, zero borrowed weights) around two orthogonal **Kesayri** architectural axes:
 
 1. **Axis 1 — Anchored Recurrent Depth (`1..4` passes) + Self-Supervised `RTP`**
@@ -16,6 +18,7 @@ Detailed engineering logs (in Russian, including failures, bugs caught, and uned
 
 **Weights & Downloads:**
 - **Hugging Face (raw `.pt`, tokenizers & full mirror):** [huggingface.co/mnnlllw/Kesayri-0.1](https://huggingface.co/mnnlllw/Kesayri-0.1)
+- **GitHub Release (`v0.1.0`):** [github.com/thorrrium/Kesayri-0.1/releases/tag/v0.1.0](https://github.com/thorrrium/Kesayri-0.1/releases/tag/v0.1.0)
 - **GitHub Repository:** [github.com/thorrrium/Kesayri-0.1](https://github.com/thorrrium/Kesayri-0.1)
 
 ---
@@ -148,7 +151,7 @@ python eval_bench.py \
 
 ## Weights
 
-Checkpoints (`.pt`) are excluded from git via `.gitignore` and hosted on **Hugging Face** ([`mnnlllw/Kesayri-0.1`](https://huggingface.co/mnnlllw/Kesayri-0.1)):
+Checkpoints (`.pt`) are excluded from git via `.gitignore` and hosted on **Hugging Face** ([`mnnlllw/Kesayri-0.1`](https://huggingface.co/mnnlllw/Kesayri-0.1)) and **GitHub Releases** ([`v0.1.0`](https://github.com/thorrrium/Kesayri-0.1/releases/tag/v0.1.0)):
 - `celestine/celestine_final.pt` (~405 MB) — Phase 4b `Celestine` chat checkpoint (`6.45B` pretrain + `1,437`-dialogue clean SFT + `RTP` refresh)
 - `celestine/celestine_base_645b.pt` (~405 MB) — Phase 3b `Celestine` base checkpoint (`p3b_rtp/latest.pt`, for benchmarks & custom SFT)
 - `celestine/tokenizer.json` — `BPE-32768` tokenizer (`CELESTINE_MIX`)
