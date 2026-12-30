@@ -58,6 +58,18 @@ Honest comparison:
 
 ---
 
+## Results & Charts
+
+![Three-Phase Pretraining Trajectory](assets/charts/01_training_trajectory.png)
+
+![Axis 1: Anchored Recurrent Depth & RTP](assets/charts/02_axis1_loop_and_rtp.png)
+
+![Axis 2: Contractive Plastic Delta Memory](assets/charts/03_axis2_plastic_memory.png)
+
+![Zero-Shot Benchmarks](assets/charts/04_zero_shot_benchmarks.png)
+
+---
+
 ## Honest Limitations
 
 - Both architectural axes are **measurably working** (`L1 > L2 > L3 > L4`, `RTP` strictly beats random early exit, `Plastic` boosts cross-boundary loss over both `cold` and `wrong_doc`).
