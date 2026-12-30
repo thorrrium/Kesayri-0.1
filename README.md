@@ -14,6 +14,10 @@ Detailed engineering logs (in Russian, including failures, bugs caught, and uned
 - [`Celestine/PRACTICE_LOG_CELESTINE.md`](Celestine/PRACTICE_LOG_CELESTINE.md)
 - [`Sango/PRACTICE_LOG_SANGO.md`](Sango/PRACTICE_LOG_SANGO.md)
 
+**Weights & Downloads:**
+- **Hugging Face (raw `.pt` + tokenizers):** [huggingface.co/mnnlllw/Kesayri-0.1](https://huggingface.co/mnnlllw/Kesayri-0.1)
+- **GitHub Release (`v0.1.0`):** [github.com/manulllow/Kesayri-0.1/releases/tag/v0.1.0](https://github.com/manulllow/Kesayri-0.1/releases/tag/v0.1.0)
+
 ---
 
 ## Models
@@ -132,9 +136,22 @@ python eval_bench.py \
 
 ## Weights
 
-Checkpoints (`.pt`, ~405 MB each) are excluded from git via `.gitignore` and can be distributed via **GitHub Releases** or **Hugging Face**:
-- `celestine_final.pt` — Phase 4b `Celestine` chat checkpoint (`6.45B` pretrain + `1,437`-dialogue clean SFT + `RTP` refresh)
-- `celestine_base_645b.pt` — Phase 3b `Celestine` base checkpoint (`p3b_rtp/latest.pt`, for benchmarks & custom SFT)
+Checkpoints (`.pt`) are excluded from git via `.gitignore` and hosted on **Hugging Face** ([`mnnlllw/Kesayri-0.1`](https://huggingface.co/mnnlllw/Kesayri-0.1)) and **GitHub Releases** ([`v0.1.0`](https://github.com/manulllow/Kesayri-0.1/releases/tag/v0.1.0)):
+- `celestine/celestine_final.pt` (~405 MB) — Phase 4b `Celestine` chat checkpoint (`6.45B` pretrain + `1,437`-dialogue clean SFT + `RTP` refresh)
+- `celestine/celestine_base_645b.pt` (~405 MB) — Phase 3b `Celestine` base checkpoint (`p3b_rtp/latest.pt`, for benchmarks & custom SFT)
+- `celestine/tokenizer.json` — `BPE-32768` tokenizer (`CELESTINE_MIX`)
+- `sango/sango_chat_v5.pt` (~125 MB) — Phase 4b `Sango` chat checkpoint (`v5`)
+- `sango/sango_final_665m.pt` (~125 MB) — Phase 3b `Sango` base checkpoint (`0.665B` `FineWeb-Edu`)
+- `sango/tokenizer.json` — `BPE-32768` tokenizer (`FineWeb-Edu`)
+
+Download directly from Hugging Face:
+```bash
+python -c "
+from huggingface_hub import hf_hub_download
+hf_hub_download(repo_id='mnnlllw/Kesayri-0.1', filename='celestine/celestine_final.pt', local_dir='hf_weights')
+hf_hub_download(repo_id='mnnlllw/Kesayri-0.1', filename='celestine/tokenizer.json', local_dir='hf_weights')
+"
+```
 
 ## License
 
